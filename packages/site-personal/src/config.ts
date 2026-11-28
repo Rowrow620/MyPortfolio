@@ -36,6 +36,7 @@ export const siteConfig: SiteConfig = {
       label: 'Mods / Game Tools',
       path: '/category/mods',
       children: [
+        { label: 'Atelier Mod Manager', path: '/project/atelier' },
         { label: 'Unlimited LOB Points & Agents', path: '/project/unlimited-lob' },
         { label: 'FastForwardSpeed (Game Multipliers)', path: '/project/fastforwardspeed' },
         { label: 'KH Save Editor - Keyblade', path: '/project/kh-save-editor-keyblade' },
@@ -56,6 +57,37 @@ export const siteConfig: SiteConfig = {
     { label: 'Contact', path: '/contact' }
   ],
   projects: [
+    {
+      id: 'atelier',
+      title: 'Atelier Mod Manager',
+      category: 'mods',
+      size: 'medium',
+      image: '/images/atelier.png',
+      imageAlt: 'Atelier Mod Manager interface showing installed mods, status toggles, and game launcher controls',
+      imagePresentation: 'demo',
+      aspectRatio: '16 / 9',
+      objectFit: 'contain',
+      showOnHome: false,
+      gradient: 'linear-gradient(135deg, #1a0b0e 0%, #2b1216 50%, #3d2814 100%)',
+      path: '/project/atelier',
+      summary: 'Open-source desktop mod manager for Lobotomy Corporation and Library of Ruina with transactional mod installs, save backups, and compiled C# Harmony runtime tweaks.',
+      tags: ['Electron', 'TypeScript', 'React', 'C#', 'Harmony', 'Vite'],
+      githubUrl: 'https://github.com/Rowrow620/altelier',
+      liveUrl: 'https://github.com/Rowrow620/altelier/releases/tag/v1.1.0',
+      stats: [
+        { label: 'Release', value: 'v1.1.0' },
+        { label: 'Automated Tests', value: '43 Passing' },
+        { label: 'Plugins', value: 'C# Harmony' },
+        { label: 'Windows Setup', value: '~98 MB' }
+      ],
+      highlights: [
+        'Transactional mod and profile operations with atomic writes, recovery journals, per-mod backups on update, and Unity save-folder snapshots.',
+        'Strict ZIP extraction and IPC security validating archive paths against traversal and Windows junctions/symlinks across context-isolated Electron boundaries.',
+        'Compiled C# (.NET Framework 4.7.2) Harmony plugins toggled directly from the UI to patch Unity/Mono game assemblies at runtime without modifying disk binaries.',
+        'Reads and updates Library of Ruina BinaryFormatter ModSetting.save files alongside Lobotomy Corp XML load orders, Unity logs, and Nexus Mods updates.'
+      ],
+      architecture: 'React + TypeScript Renderer -> Context-Isolated Preload IPC -> Node/Electron Services (Atomic Store, Archive Validator, Save Backups) -> Compiled C# Harmony Plugins.'
+    },
     {
       id: 'piano-analyzer',
       title: 'Piano Analyzer',
