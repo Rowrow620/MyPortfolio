@@ -334,6 +334,7 @@ describe('Personal Portfolio Page Regression Tests', () => {
       expect(screen.getByRole('heading', { name: 'Mods & Game Tools' })).toBeInTheDocument();
       expect(screen.getAllByRole('link').map((link) => link.getAttribute('href'))).toEqual([
         '/project/atelier',
+        '/project/itembuddy',
         '/project/unlimited-lob',
         '/project/fastforwardspeed',
         '/project/kh-save-editor-keyblade',

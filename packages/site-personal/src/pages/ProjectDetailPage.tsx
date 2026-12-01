@@ -97,7 +97,11 @@ export const ProjectDetailPage: React.FC = () => {
       )}
 
       {project.additionalMedia?.map((media) => (
-        <figure className={styles.demoMedia} key={media.image}>
+        <figure
+          className={styles.demoMedia}
+          key={media.image}
+          style={media.maxWidth ? { maxWidth: media.maxWidth, marginInline: 'auto' } : undefined}
+        >
           <img
             src={media.image.startsWith('/') ? `${import.meta.env.BASE_URL}${media.image.slice(1)}` : media.image}
             alt={media.imageAlt}

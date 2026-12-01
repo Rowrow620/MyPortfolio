@@ -37,6 +37,7 @@ export const siteConfig: SiteConfig = {
       path: '/category/mods',
       children: [
         { label: 'Atelier Mod Manager', path: '/project/atelier' },
+        { label: 'ItemBuddy (Deadlock)', path: '/project/itembuddy' },
         { label: 'Unlimited LOB Points & Agents', path: '/project/unlimited-lob' },
         { label: 'FastForwardSpeed (Game Multipliers)', path: '/project/fastforwardspeed' },
         { label: 'KH Save Editor - Keyblade', path: '/project/kh-save-editor-keyblade' },
@@ -87,6 +88,43 @@ export const siteConfig: SiteConfig = {
         'Reads and updates Library of Ruina BinaryFormatter ModSetting.save files alongside Lobotomy Corp XML load orders, Unity logs, and Nexus Mods updates.'
       ],
       architecture: 'React + TypeScript Renderer -> Context-Isolated Preload IPC -> Node/Electron Services (Atomic Store, Archive Validator, Save Backups) -> Compiled C# Harmony Plugins.'
+    },
+    {
+      id: 'itembuddy',
+      title: 'ItemBuddy',
+      category: 'mods',
+      size: 'medium',
+      showOnHome: false,
+      image: '/images/itembuddy-banner.png',
+      imageAlt: 'ItemBuddy, a Deadlock shop mod, with Rem beside the project name',
+      aspectRatio: '1200 / 320',
+      objectFit: 'contain',
+      additionalMedia: [
+        {
+          image: '/images/itembuddy-shortlist.png',
+          imageAlt: 'ItemBuddy shortlist for Pocket showing three item suggestions and enemy hero filters',
+          imageCaption: 'The shortlist suggests up to three items using the current hero, enemies, and match time.',
+          aspectRatio: '466 / 303',
+          maxWidth: '466px'
+        },
+        {
+          image: '/images/itembuddy-counter.png',
+          imageAlt: 'Dispel Magic in the Deadlock shop with a Counter rating and an enemy hero portrait',
+          imageCaption: 'Item ratings appear beside the price, with a portrait identifying the relevant enemy.',
+          aspectRatio: '507 / 483',
+          maxWidth: '507px'
+        }
+      ],
+      path: '/project/itembuddy',
+      summary: 'Deadlock shop mod that suggests items based on your hero, the enemy team, and the match clock.',
+      tags: ['JavaScript', 'Python', 'Source 2', 'Panorama UI'],
+      githubUrl: 'https://github.com/Rowrow620/ItemBuddy',
+      highlights: [
+        'Shows up to three item suggestions in the shop, with enemy portraits to filter the shortlist.',
+        'Adds item ratings and hover details using hero purchase rates, win rates, and known item counters.',
+        'Uses a bundled snapshot of public match statistics, so recommendations work offline.',
+        'Python tools prepare the statistics and build a VPK containing the JavaScript, XML, and CSS shop interface.'
+      ]
     },
     {
       id: 'piano-analyzer',

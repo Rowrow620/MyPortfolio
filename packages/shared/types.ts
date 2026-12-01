@@ -15,6 +15,7 @@ export interface ProjectData {
     imageAlt: string;
     imageCaption?: string;
     aspectRatio?: string;
+    maxWidth?: string;
   }[];
   imagePresentation?: 'banner' | 'demo';
   contentWarning?: string;
